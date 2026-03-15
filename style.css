@@ -95,7 +95,7 @@ section {
 }
 #about {
     background-image: url(DSCF2861.JPG);
-    background-size: cover;             
+    background-size: contain;             
     background-position: center;    
     background-repeat: no-repeat;    
     backface-visibility: 50%;
